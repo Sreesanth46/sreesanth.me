@@ -47,11 +47,11 @@ export const NavbarLinks: INavLink[] = [
     icon: ResponsiveLabel({ icon: ArticleOutlined, label: 'Blogs' }),
     to: '/blogs',
   },
-  {
-    label: 'Projects',
-    icon: ResponsiveLabel({ icon: LightBulbOutlined, label: 'Projects' }),
-    to: '/projects',
-  },
+  // {
+  //   label: 'Projects',
+  //   icon: ResponsiveLabel({ icon: LightBulbOutlined, label: 'Projects' }),
+  //   to: '/projects',
+  // },
   {
     label: 'Resume',
     icon: CvOutlinedIcon,
