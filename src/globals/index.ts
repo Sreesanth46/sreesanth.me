@@ -1,7 +1,6 @@
 import { h } from 'vue';
 import Github from '~/icons/Github.vue';
 import Linkedin from '~/icons/Linkedin.vue';
-import LightBulbOutlined from '~/icons/LightBulbOutlined.vue';
 import CvOutlinedIcon from '~/icons/CvOutlinedIcon.vue';
 import ArticleOutlined from '~/icons/ArticleOutlined.vue';
 
